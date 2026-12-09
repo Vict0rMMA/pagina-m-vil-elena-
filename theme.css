@@ -7142,3 +7142,12 @@ html.liviano .hero-pase img { transform: none; transition: opacity 1200ms ease !
 /* Catálogo: el celular no dibuja las tarjetas que están fuera de pantalla
    (85 tarjetas de una vez trababan los teléfonos lentos). */
 #products-grid > .producto { content-visibility: auto; contain-intrinsic-size: auto 360px; }
+
+/* Barra de abajo con 7 botones (se sumó "Lo nuevo"): textos un poco más
+   chicos y sin márgenes extra para que quepan hasta en 320 px. */
+#bottom-dock .dock-row { padding: 0 2px; }
+#bottom-dock .dock-item { flex: 1 1 0; min-width: 0; padding-left: 0; padding-right: 0; }
+#bottom-dock .dock-item span:not(.cart-badge) { font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: clip; max-width: 100%; letter-spacing: -0.01em; }
+@media (max-width: 340px) {
+  #bottom-dock .dock-item span:not(.cart-badge) { font-size: 9.5px; }
+}
